@@ -52,4 +52,4 @@ The dashboard should be tested using:
 The interactive COVID-19 dashboard has been developed with country selection, metric cards, a cumulative trend line chart and a daily new cases bar chart.
 
 ## Author
-Individual Software Engineering Project
+Tebogo Makgakga
